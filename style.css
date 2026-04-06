@@ -1,0 +1,165 @@
+ footer {
+     margin-top: 15px;
+ }
+
+ .attribution {
+     font-size: 16px;
+     text-align: center;
+ }
+
+ .attribution a {
+     color: hsl(228, 45%, 44%);
+ }
+
+ body {
+     margin: 0;
+     min-height: 100vh;
+     background-color: hsl(0, 6%, 24%);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     font-family: "Josefin Sans", sans-serif;
+ }
+
+ .container {
+     display: flex;
+     /* flex-direction: row;
+     justify-content: center;
+     align-items: center; */
+     max-width: 1100px;
+     height: 550px;
+     margin-top: 20px;
+ }
+
+
+ .first {
+     background-image: url(./images/bg-pattern-desktop.svg);
+     background-repeat: no-repeat;
+     background-position: top left;
+     background-size: contain;
+     background-color: hsl(0, 100%, 98%);
+     /* height: 500px; */
+     width: 550px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     padding: 60px 80px;
+
+ }
+
+ .first img {
+     margin-bottom: 40px;
+ }
+
+ .first h1 span {
+     color: hsl(0, 36%, 70%);
+     font-weight: 300;
+ }
+
+ .first>h1 {
+     margin: 0 0 10px;
+     font-size: 60px;
+     line-height: 1.1;
+     letter-spacing: 12px;
+     font-weight: 600;
+     text-transform: uppercase;
+
+ }
+
+ .first>p {
+     font-size: 14px;
+     line-height: 1.4;
+     max-width: 420px;
+     margin-bottom: 20px;
+     color: hsl(0, 36%, 70%);
+ }
+
+ .second {
+     flex: 1;
+ }
+
+
+ .second>img {
+     height: 100%;
+     width: 100%;
+     object-fit: cover;
+ }
+
+ .email-box {
+     position: relative;
+     width: 400px;
+ }
+
+ .email-box input {
+     width: 74%;
+     height: 50px;
+     padding-left: 20px;
+     padding-right: 80px;
+     /* 🔑 space for the button */
+     background: transparent;
+     border-radius: 25px;
+     border: 1px solid hsl(0, 36%, 70%);
+     outline: none;
+ }
+
+
+ .email-box button {
+     position: absolute;
+     top: 0;
+     right: 0;
+     padding: 0;
+
+     width: 80px;
+     height: 50px;
+
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+     background-color: hsl(0, 74%, 74%);
+     border: none;
+     border-radius: 25px;
+     cursor: pointer;
+     transition: background-color 0.3s ease;
+ }
+
+ .email-box button:hover {
+     background-color: hsl(0, 80%, 86%);
+ }
+
+
+ .email-box button img {
+     width: 20px;
+     height: 20px;
+     object-fit: contain;
+     vertical-align: middle;
+ }
+
+ #error-message {
+     display: none;
+     color: hsl(0, 100%, 67%);
+     font-size: 12px;
+     margin-top: 8px;
+     font-weight: 400;
+ }
+
+ /* MOBILE DESIGN */
+ @media (max-width: 450px) {
+     .container {
+         flex-direction: column;
+         height: auto;
+     }
+
+     .first {
+         width: 100%;
+         padding: 40px 20px;
+         background-image: url(./images/bg-pattern-mobile.svg);
+         background-position: top center;
+     }
+
+     .second {
+         width: 100%;
+         margin-top: 20px;
+     }
+ }
